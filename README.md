@@ -14,18 +14,15 @@
 <br>
 <h3>Pushups Demo:-
 <br />
-<img align="center" src="https://github.com/shreyanshsatvik/personal-trainer/blob/main/Gif/pushups.gif"  />
+<img align="center" src="https://github.com/dsalinas0929/Personal_Trainer_Mediapipe/blob/main/Gif/pushups.gif"  />
 <br>
 Squats Live Demo :-
 <br>
-<img align="center" src="https://github.com/shreyanshsatvik/personal-trainer/blob/main/Gif/squats.gif"  />
+<img align="center" src="https://github.com/dsalinas0929/Personal_Trainer_Mediapipe/blob/main/Gif/squats.gif"  />
 <br />
 Crunches Demo :- 
 <br />
-<img align ="center" src="https://github.com/shreyanshsatvik/personal-trainer/blob/main/Gif/crunches.gif" />
+<img align ="center" src="https://github.com/dsalinas0929/Personal_Trainer_Mediapipe/blob/main/Gif/crunches.gif" />
 <br />
  </h3>
-
-**Made with :heart:** 
-              **-BiraVirus** 
 
